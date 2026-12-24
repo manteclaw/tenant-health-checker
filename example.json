@@ -1,0 +1,4 @@
+{"tenants": [
+ {"namespace": "acme", "quota": 100, "used": 42, "keys": 1, "topups": 0, "last_activity_days_ago": 1},
+ {"namespace": "beta", "quota": 100, "used": 2, "keys": 0, "topups": 0, "last_activity_days_ago": 12},
+ {"namespace": "gamma", "quota": 1000, "used": 950, "keys": 2, "topups": 1, "last_activity_days_ago": 0}]}
